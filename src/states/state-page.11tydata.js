@@ -3,12 +3,12 @@ import { getTestimonialsPool } from '../../data/testimonialsPool.js';
 import { getWhyChoosePool } from '../../data/whyChoosePool.js';
 import { getWhoWeArePool } from '../../data/whoWeArePool.js';
 import {
-  ampacityTiers,
-  obsoletePanels,
-  upgradeIndicators,
-  panelBrands,
-  getRegionalUpgradeProfile
-} from '../../data/panelGuides.js';
+  errorCodeDecoder,
+  machineTypes,
+  emergencyTriageSteps,
+  washerBrands,
+  getRegionalWasherProfile
+} from '../../data/washerGuides.js';
 
 function getSeededRandom(seedString) {
   let seed = 0;
@@ -39,10 +39,10 @@ export default {
       const stateName = data.state.name;
       const rand = getSeededRandom(`st-title-${data.state.slug}`);
       const titles = [
-        `24 Hour Electrical Panel Upgrades in ${stateName} | 200A & 400A`,
-        `100A to 200A Panel Upgrade in ${stateName} | ${data.site.BRAND}`,
-        `24/7 Emergency Panel, FPE & Zinsco Replacement Across ${stateName}`,
-        `Residential & Commercial Electrical Panel Upgrades in ${stateName}`
+        `24 Hour Washer Repair in ${stateName} | Same-Day Pros`,
+        `24/7 Emergency Washing Machine Repair Across ${stateName}`,
+        `Residential & Commercial Washer Repair Services in ${stateName}`,
+        `Front-Load & Top-Load Washer Repair in ${stateName}`
       ];
       return titles[Math.floor(rand() * titles.length)];
     },
@@ -50,10 +50,10 @@ export default {
       const stateName = data.state.name;
       const rand = getSeededRandom(`st-desc-${data.state.slug}`);
       const descs = [
-        `Need 24 hour electrical panel upgrade service in ${stateName}? Call ${data.site.PHONE} to connect across ${data.state.cities.length} cities for residential & commercial 200A/400A heavy-ups & FPE/Zinsco swaps.`,
-        `24/7 emergency electrical panel replacement and 100A to 200A upgrade in ${stateName}. Permitted copper-bus panels, EV/solar load centers, fuse conversions & Type 2 surge protection.`,
-        `Trusted electrical panel upgrade company network in ${stateName}. Square D, Eaton, Siemens, GE, Leviton & FPE/Zinsco replacements with permit & utility coordination.`,
-        `Commercial 24/7 switchgear and residential 200A/400A electrical service heavy-ups across ${stateName}. Meter base replacements, shop subpanels, and NEC inspections.`
+        `Need 24 hour washer repair service in ${stateName}? Call ${data.site.PHONE} across ${data.state.cities.length} cities for leaking washers, drain pumps, OE/5C error fixes & door locks.`,
+        `24/7 emergency washing machine repair in ${stateName}. Licensed appliance pros fix LG, Samsung, Whirlpool, Maytag, GE & Speed Queen residential and commercial machines.`,
+        `Trusted washing machine repair company network in ${stateName}. Same-day dispatch for door boot bellows, spin belts, shift actuators, suspension rods & coin-op extractors.`,
+        `Commercial 24/7 laundromat washer service and residential washer repair throughout ${stateName}. On-site diagnostics and written estimates before parts installation.`
       ];
       return descs[Math.floor(rand() * descs.length)];
     },
@@ -61,9 +61,9 @@ export default {
       const stateName = data.state.name;
       const rand = getSeededRandom(`st-h1-${data.state.slug}`);
       const h1s = [
-        `24/7 Electrical Panel Upgrade Services in ${stateName}`,
-        `Residential & Commercial 200A/400A Heavy-Ups Across ${stateName}`,
-        `Licensed Panel Upgrade & Replacement Specialists in ${stateName}`
+        `24 Hour Washer Repair Services in ${stateName}`,
+        `Residential & Commercial Washing Machine Repair in ${stateName}`,
+        `24/7 Emergency Washer Repair Pros Across ${stateName}`
       ];
       return h1s[Math.floor(rand() * h1s.length)];
     },
@@ -92,11 +92,10 @@ export default {
       return allWhoWeAre[Math.floor(rand() * allWhoWeAre.length)];
     },
     regionalRisk: (data) => {
-      return getRegionalUpgradeProfile(data.state.abbr, data.state.name);
+      return getRegionalWasherProfile(data.state.abbr, data.state.name);
     },
-    ampacityTiers: () => ampacityTiers,
-    obsoletePanels: () => obsoletePanels,
-    stateSymptoms: () => upgradeIndicators,
-    stateBrands: () => panelBrands
+    errorCodeDecoder: () => errorCodeDecoder,
+    machineTypes: () => machineTypes,
+    washerBrands: () => washerBrands
   }
 };

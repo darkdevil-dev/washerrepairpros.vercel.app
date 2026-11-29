@@ -6,8 +6,8 @@ pagination:
   alias: service
 permalink: "services/{{ service.slug }}/index.html"
 eleventyComputed:
-  title: "24 Hour {{ service.title }} Near Me | Panel Upgrade Pros"
-  description: "24/7 residential & commercial {{ service.title }} near you by licensed US electricians. Call {{ site.PHONE }} to coordinate NEC load calculations, permitting, and 100A/200A/400A installations."
+  title: "24 Hour {{ service.title }} Near Me | Washer Repair Pros"
+  description: "24/7 residential & commercial {{ service.title }} near you by vetted US appliance technicians. Call {{ site.PHONE }} for rapid on-site washer diagnostics and OEM part repairs."
 ---
 
 {# ── Schemas ────────────────────────────────────────────────────────────── #}
@@ -29,7 +29,7 @@ eleventyComputed:
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.DOMAIN }}/" },
-    { "@type": "ListItem", "position": 2, "name": "Upgrade Services", "item": "{{ site.DOMAIN }}/services/" },
+    { "@type": "ListItem", "position": 2, "name": "Washer Services", "item": "{{ site.DOMAIN }}/services/" },
     { "@type": "ListItem", "position": 3, "name": "{{ service.title }}", "item": "{{ site.DOMAIN }}/services/{{ service.slug }}/" }
   ]
 }
@@ -42,7 +42,7 @@ eleventyComputed:
       <i class="ph ph-house" style="font-size:13px"></i>
       <a href="/">Home</a>
       <span class="bc-sep">›</span>
-      <a href="/services/">Upgrade Services</a>
+      <a href="/services/">Washer Services</a>
       <span class="bc-sep">›</span>
       <span>{{ service.title }}</span>
     </div>
@@ -51,36 +51,33 @@ eleventyComputed:
 
 {# ── Banner ─────────────────────────────────────────────────────────────── #}
 <div class="rs-banner">
-  <div class="banner-bg">
-    <img src="/assets/images/global_hero.webp" alt="Electrical Panel Upgrade Background" loading="lazy">
-  </div>
   <div class="container" style="position:relative;z-index:2">
     <div class="banner-row">
       <div class="banner-content-col">
         <div class="banner-content">
           <div class="sub-label">
-            <span class="live-dot"></span> {{ service.category or 'Electrical Panel Upgrade' }}
+            <span class="live-dot"></span> {{ service.category or '24/7 Washer Repair' }}
           </div>
           <h1 class="title">
             {{ service.title }} <span id="svcLocationSpan">Near Me</span>
           </h1>
           <p class="description" id="svcBannerDesc">
-            {{ service.description }} Available 24/7 for residential and commercial electrical panel upgrades near you—with NEC load calculations, municipal permits, and utility coordination.
+            {{ service.description }} Available 24/7 for residential and commercial washing machine repair near you—covering front-load, top-load, stacked, and commercial units.
           </p>
           <div class="btn-part" style="margin-top:26px;">
             <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
               <i class="ph ph-phone-call" style="font-size:17px"></i>
               {{ site.PHONE }}
             </a>
-            <a class="readon-ghost-light" href="/contact/">
-              <i class="ph ph-clipboard-text" style="font-size:17px"></i>
-              Request Project Quote
+            <a class="readon-ghost-aqua" href="/contact/">
+              <i class="ph ph-wrench" style="font-size:17px"></i>
+              Request Washer Tech
             </a>
           </div>
         </div>
       </div>
       <div class="banner-img-box">
-        <img src="/assets/images/{{ service.image or '200-amp-panel-upgrade.webp' }}" alt="{{ service.title }} by licensed local US electricians" width="800" height="600" fetchpriority="high" decoding="async">
+        <img src="/assets/images/{{ service.image or 'global_hero.webp' }}" alt="{{ service.title }} by local US washing machine technicians" width="800" height="600" fetchpriority="high" decoding="async">
       </div>
     </div>
   </div>
@@ -95,18 +92,17 @@ eleventyComputed:
           <div class="sub-line"></div>
           <span class="sub-text">
             <i class="ph ph-info" style="font-size:13px"></i>
-            Upgrade Scope &amp; Compliance
+            Diagnostic Scope &amp; Brands
           </span>
-          <h2>Professional {{ service.title }} <span id="svcLocH2">Nationwide</span></h2>
+          <h2>Same-Day {{ service.title }} <span id="svcLocH2">Nationwide</span></h2>
           <p>
-            When planning a {{ service.title | lower }},
-            {{ site.BRAND }} connects you with vetted, NEC-compliant electricians in your local service area.
-            Modernizing your electrical service protects property safety, unlocks appliance capacity, and clears insurance or real estate inspections cleanly.
+            When your laundry room faces {{ service.title | lower }},
+            {{ site.BRAND }} connects you with vetted local appliance technicians quickly.
+            Catching worn door boots, failing drain impellers, or leaking solenoid valves early saves subfloors, baseboards, and stacked dryers from costly water damage.
           </p>
           <p>
-            Dispatched contractors install UL-listed copper-bus load centers from Square D, Eaton, Siemens, GE, and smart panel manufacturers,
-            complete dual-rod NEC grounding and cold-water bonding, and coordinate local municipal inspection approvals.
-            Browse all <a href="/services/" id="svcAllLink" style="color:var(--primary);text-decoration:underline">12 electrical panel upgrade services</a>.
+            Dispatched technicians service LG, Samsung, Whirlpool, Maytag, GE, Bosch, Electrolux, Frigidaire, Kenmore, and Speed Queen extractors, inspect every fault code on-site, and provide a written estimate before parts installation.
+            Explore all <a href="/services/" id="svcAllLink" style="color:var(--primary);text-decoration:underline">12 washing machine repair services</a>.
           </p>
           <div class="btn-part" style="margin-top:26px">
             <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
@@ -115,13 +111,13 @@ eleventyComputed:
             </a>
             <a class="readon-outline" href="/contact/">
               <i class="ph ph-envelope" style="font-size:17px"></i>
-              Schedule Site Assessment
+              Schedule On-Site Repair
             </a>
           </div>
         </div>
       </div>
       <div class="choose-img">
-        <img src="/assets/images/{{ service.image or '200-amp-panel-upgrade.webp' }}" alt="{{ service.title }} installation by licensed electrician" width="800" height="600" loading="lazy" decoding="async">
+        <img src="/assets/images/{{ service.image or 'global_hero.webp' }}" alt="{{ service.title }} specialist service schematic" width="800" height="600" loading="lazy" decoding="async">
       </div>
     </div>
   </div>
@@ -130,11 +126,11 @@ eleventyComputed:
 {# ── CTA Strip ──────────────────────────────────────────────────────────── #}
 <div class="cta-strip">
   <div class="container">
-    <h2 id="svcCtaH2">Ready for {{ service.title }}?</h2>
-    <p>Speak with our dispatch team to connect with a licensed local electrical contractor for load sizing and a written project quote.</p>
+    <h2 id="svcCtaH2">Need {{ service.title }} Today?</h2>
+    <p>Call our 24/7 dispatch team to connect with a local appliance repair technician near you for fast diagnostics and OEM repairs.</p>
     <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
       <i class="ph ph-phone-call" style="font-size:18px"></i>
-      {{ site.PHONE }} — Call Dispatch
+      {{ site.PHONE }} — Call 24/7 Dispatch
     </a>
   </div>
 </div>
@@ -167,7 +163,7 @@ eleventyComputed:
 
   var desc = document.getElementById('svcBannerDesc');
   if (desc) {
-    desc.textContent = SVC_DESC + ' Local licensed electrical contractors serving ' + locText.replace(/^in\s+/i, '') + ' handle permitting, load calculation, and utility shutoff coordination.';
+    desc.textContent = SVC_DESC + ' Local 24/7 appliance repair technicians serving ' + locText.replace(/^in\s+/i, '') + ' carry OEM drain pumps, door latches, belts, and inlet valves.';
   }
 
   var ctaH2 = document.getElementById('svcCtaH2');
@@ -180,10 +176,10 @@ eleventyComputed:
     if (loc.citySlug) extra += '<span class="bc-sep">›</span><a href="/' + loc.stateSlug + '/' + loc.citySlug + '/">' + loc.cityName + '</a>';
     bc.innerHTML = '<i class="ph ph-house" style="font-size:13px"></i>'
       + '<a href="/">Home</a>' + extra
-      + '<span class="bc-sep">›</span><a href="/services/">Upgrade Services</a>'
+      + '<span class="bc-sep">›</span><a href="/services/">Washer Services</a>'
       + '<span class="bc-sep">›</span><span>' + SVC_TITLE + '</span>';
   }
 
-  document.title = SVC_TITLE + ' ' + locText + ' | {{ site.BRAND }}';
+  document.title = '24 Hour ' + SVC_TITLE + ' ' + locText + ' | {{ site.BRAND }}';
 })();
 </script>

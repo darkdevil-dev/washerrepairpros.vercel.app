@@ -1,99 +1,99 @@
 const services = [
   {
-    slug: '200-amp-panel-upgrade',
-    category: 'Most Popular',
-    title: '100A to 200A Electrical Panel Upgrade',
-    description: 'Outgrowing an older 100-amp service box? Upgrade to a modern 200-amp copper-bus load center with 40–42 circuit spaces, full NEC load calculations, grounding upgrades, and utility coordination for reliable whole-home capacity.',
-    icon: '🔌',
-    image: '200-amp-panel-upgrade.webp'
+    slug: 'leaking-washer-repair',
+    category: 'Urgent Flood',
+    title: 'Leaking Washing Machine Repair',
+    description: 'Water pooling under your washer during wash or spin? Connect 24/7 with local appliance technicians to replace split door boot bellows gaskets, cracked drain hoses, pump seals, and leaking tub hoses before floor damage spreads.',
+    icon: '💧',
+    image: 'leaking-washer-repair.webp'
   },
   {
-    slug: '400-amp-heavy-up-upgrade',
-    category: 'High Capacity',
-    title: '400A Heavy-Up Service Upgrade',
-    description: 'Power large custom homes, dual HVAC systems, pool heaters, workshops, and multiple EV chargers effortlessly with a Class 320 / dual-200A 400-amp heavy-up service entrance and upgraded meter socket.',
-    icon: '⚡',
-    image: '400-amp-heavy-up.webp'
+    slug: 'washer-not-draining-repair',
+    category: 'Emergency Drain',
+    title: 'Washer Not Draining & Drain Pump Repair',
+    description: 'Standing soapy water trapped inside the drum? Skilled technicians clear coin-trap obstructions, flush blocked standpipe drain hoses, test pressure switches, and replace burned-out drain pump motors fast.',
+    icon: '🚰',
+    image: 'washer-not-draining.webp'
   },
   {
-    slug: 'fpe-zinsco-panel-replacement',
-    category: 'Safety Recall',
-    title: 'Federal Pacific (FPE) & Zinsco Replacement',
-    description: 'Home insurers frequently flag Federal Pacific Stab-Lok and Zinsco / GTE Sylvania panels due to documented breaker trip-failure hazards. Replace recalled hardware with a UL-listed modern load center that passes inspection.',
-    icon: '⚠️',
-    image: 'fpe-zinsco-replacement.webp'
-  },
-  {
-    slug: 'fuse-box-to-breaker-upgrade',
-    category: 'Historic Homes',
-    title: 'Fuse Box to Breaker Panel Conversion',
-    description: 'Eliminate blown glass screw-in fuses and unsafe Edison-base overfusing in older residences. Convert legacy 60A fuse boxes into modern 150A or 200A circuit breaker panels with AFCI/GFCI protection.',
+    slug: 'washer-not-spinning-repair',
+    category: 'Drive & Spin',
+    title: 'Washer Not Spinning or Agitating Repair',
+    description: 'Loads staying soaking wet after the cycle finishes? Restore full high-speed extraction with OEM drive belt replacements, top-load shift actuators, motor couplers, stator hall sensors, and drive pulley repairs.',
     icon: '🔄',
-    image: 'fuse-box-conversion.webp'
+    image: 'washer-not-spinning.webp'
   },
   {
-    slug: 'subpanel-installation-upgrade',
-    category: 'Circuit Expansion',
-    title: 'Garage, Workshop & ADU Subpanels',
-    description: 'Need more circuit slots for a detached garage, basement remodel, hot tub, or ADU? Install a dedicated 60A–125A subpanel with properly sized feeder conductors and NEC-isolated neutral and ground bars.',
-    icon: '🧰',
-    image: 'subpanel-installation.webp'
+    slug: 'front-load-washer-repair',
+    category: 'Front-Load',
+    title: 'Front-Load Washer & Boot Seal Repair',
+    description: 'Solve torn gray rubber door boots, mildew odor leaks, unbalanced HE spin cycles, and cracked spider shafts on LG, Samsung, Whirlpool, Bosch, and Electrolux front-load washing machines.',
+    icon: '🫧',
+    image: 'front-load-washer.webp'
   },
   {
-    slug: 'meter-base-service-mast-repair',
-    category: 'Utility Entrance',
-    title: 'Meter Base & Service Mast Replacement',
-    description: 'Rusted meter cans, loose utility jaws, cracked weatherheads, and storm-bent service masts create serious safety hazards. Upgrade exterior service entrance risers, SEU cables, and emergency exterior disconnects.',
-    icon: '📡',
-    image: 'meter-base-service-mast.webp'
+    slug: 'top-load-washer-repair',
+    category: 'Top-Load',
+    title: 'Top-Load Washer & Suspension Repair',
+    description: 'Eliminate violent banging, off-balance spin shutdowns, and weak agitation in top-load washers. Replace stretched suspension rod kits, agitator directional cogs, gearcases, and lid switches.',
+    icon: '🛠️',
+    image: 'top-load-washer.webp'
   },
   {
-    slug: 'ev-solar-ready-panel-upgrade',
-    category: 'Clean Energy',
-    title: 'EV Charger & Solar-Ready Panel Upgrade',
-    description: 'Prepare your electrical service for Level 2 EV charging, rooftop solar backfeed breakers, battery storage, and cold-climate heat pumps using 200A/225A solar-ready load centers and NEC load management.',
-    icon: '🔋',
-    image: 'ev-solar-ready-panel.webp'
+    slug: 'washer-door-lid-lock-repair',
+    category: 'Safety Latch',
+    title: 'Washer Door Latch & Lid Lock Replacement',
+    description: 'Washer door locked shut with wet laundry trapped inside or flashing DE / dL error codes? Dispatch a local technician to safely release the catch and replace defective mechanical strikers or electronic lock assemblies.',
+    icon: '🔒',
+    image: 'washer-door-lock.webp'
   },
   {
-    slug: 'main-breaker-bus-bar-upgrade',
-    category: 'Core Load Center',
-    title: 'Main Breaker & Copper Bus Bar Upgrade',
-    description: 'Replace corroded aluminum bus bars, heat-pitted breaker stabs, and failing 100A–200A main disconnects with heavy-duty tin-plated copper bus load centers built for cooler operation under continuous loads.',
-    icon: '⚡',
-    image: 'main-breaker-bus-bar.webp'
+    slug: 'washer-control-board-error-code-repair',
+    category: 'Diagnostics',
+    title: 'Washer Control Board & Error Code Repair',
+    description: 'Pinpoint flashing OE, UE, IE, LE, 5C, 4C, F21, or F9E1 fault codes quickly. Appliance specialists test wire harnesses, main inverter PCB boards, thermistor sensors, and touch user-interface consoles.',
+    icon: '🖥️',
+    image: 'washer-control-board.webp'
   },
   {
-    slug: 'obsolete-challenger-pushmatic-upgrade',
-    category: 'Legacy Panels',
-    title: 'Challenger & Pushmatic Panel Replacement',
-    description: 'Discontinued Challenger, Bulldog Pushmatic, and split-bus panels rely on scarce, aging breakers. Upgrade safely to a modern panelboard with readily available UL-listed breakers and clean directory labeling.',
-    icon: '🛡️',
-    image: 'challenger-pushmatic-replacement.webp'
+    slug: 'washer-drum-bearing-shock-repair',
+    category: 'Noise & Vibration',
+    title: 'Loud Washer Bearing & Shock Absorber Repair',
+    description: 'Stop jet-engine roaring noises during spin cycles and machines walking across the laundry room floor. Service rear tub bearings, damper shock struts, leveling legs, and concrete counterweights.',
+    icon: '🔊',
+    image: 'washer-bearing-shock.webp'
   },
   {
-    slug: 'whole-home-surge-grounding-upgrade',
-    category: 'Surge & Ground',
-    title: 'Whole-Home Surge & Grounding Upgrade',
-    description: 'Bring older homes up to modern NEC Article 230 & 250 standards with dual 8-foot copper ground rods, cold-water pipe bonding jumpers, intersystem bonding terminals, and panel-mounted Type 1/Type 2 SPDs.',
-    icon: '🛡️',
-    image: 'whole-home-surge-grounding.webp'
+    slug: 'washer-water-inlet-valve-fill-repair',
+    category: 'Fill & Valves',
+    title: 'Water Inlet Valve & Fill Sensor Repair',
+    description: 'Slow trickle fill, missing hot/cold cycles, or continuous filling even when powered off? Replace dual/triple solenoid water inlet valves, clogged mesh inlet screens, and water-level air domes.',
+    icon: '🚿',
+    image: 'washer-inlet-valve.webp'
   },
   {
-    slug: 'double-tapped-breaker-panel-remediation',
-    category: 'Inspection Fix',
-    title: 'Double-Tapped & Full Panel Remediation',
-    description: 'Clear home-sale electrical inspection flags fast. Eliminate double-tapped hot conductors, crowded neutral bars, improper wire gauges, and missing AFCI/GFCI breakers through clean panel upgrades or re-termination.',
-    icon: '🔧',
-    image: 'double-tapped-remediation.webp'
+    slug: 'stackable-washer-dryer-combo-repair',
+    category: 'Closet & Combo',
+    title: 'Stackable Laundry Center & Combo Repair',
+    description: 'Need repair inside a tight hallway closet or condo utility nook? Technicians service unitized laundry centers, stacked front-load pairs, compact 24-inch European units, and heat-pump washer-dryer combos.',
+    icon: '🧺',
+    image: 'stackable-washer-combo.webp'
   },
   {
-    slug: 'commercial-3-phase-panel-upgrade',
+    slug: '24-7-emergency-washer-service',
+    category: '24/7 Dispatch',
+    title: '24/7 Emergency Washing Machine Service',
+    description: 'Flooding laundry room, stuck electrical fill solenoid, or burning rubber motor odor after hours? Connect 24 hours a day with emergency appliance technicians equipped for rapid stabilization and repair.',
+    icon: '🚨',
+    image: 'emergency-washer-service.webp'
+  },
+  {
+    slug: 'commercial-laundromat-washer-repair',
     category: 'Commercial',
-    title: 'Commercial 3-Phase Panel & Switchgear',
-    description: 'Support expanding retail, restaurant, warehouse, and office electrical loads with 208V/480V 3-phase panelboard upgrades, bolt-on main distribution panels, phase balancing, and service disconnects.',
+    title: 'Commercial & Coin-Op Washer Repair',
+    description: 'Minimize downtime for coin laundromats, apartment shared laundry rooms, hotels, and salons. Service high-capacity Speed Queen, Dexter, Maytag Commercial, and Alliance extractors.',
     icon: '🏢',
-    image: 'commercial-3-phase-panel.webp'
+    image: 'commercial-washer-repair.webp'
   }
 ];
 

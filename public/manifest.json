@@ -1,20 +1,15 @@
 {
-  "name": "Panel Upgrade Pros",
-  "short_name": "Panel Pros",
-  "description": "USA electrical panel upgrade referral network for 100A to 200A upgrades, 400A heavy-ups, FPE & Zinsco replacements, fuse box conversions, and subpanels.",
+  "name": "Washer Repair Pros — 24/7 USA Emergency Washing Machine Repair",
+  "short_name": "Washer Repair Pros",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0b1412",
-  "theme_color": "#0f766e",
-  "orientation": "portrait",
+  "background_color": "#0b132b",
+  "theme_color": "#1d4ed8",
   "icons": [
     {
       "src": "/favicon.svg",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "type": "image/svg+xml"
     }
-  ],
-  "categories": ["business", "utilities"],
-  "lang": "en-US"
+  ]
 }

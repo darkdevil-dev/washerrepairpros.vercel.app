@@ -1,54 +1,46 @@
 export function getTestimonialsPool(city, state, brand) {
-  const location = city ? city.name : state.name;
+  const location = city ? `${city.name}, ${state.abbr}` : state.name;
 
   return [
     {
-      text: `Our 1970s home in ${location} had a Federal Pacific Stab-Lok panel flagged by our home insurer. Calling ${brand} connected us with a licensed electrician who upgraded us to a 200-amp copper-bus panel, coordinated utility shutoff, and passed city inspection smoothly.`,
-      author: `M. Thompson · Homeowner`
+      text: `Front-load washer started leaking soapy water onto our laundry room tile mid-spin. ${brand} connected us with a local pro in ${location} who replaced the torn door boot bellows seal the same afternoon.`,
+      author: 'Homeowner — Door Boot Leak Repair',
     },
     {
-      text: `Every time our central AC and dryer ran together in ${location}, lights dimmed and the 100A main breaker tripped. The contractor performed an NEC load calculation and upgraded our service to 200 amps with clean labeling and dual ground rods.`,
-      author: `D. Patel · Residential Client`
+      text: `Our LG washer flashed an OE code with 10 gallons of standing water trapped inside and the door locked shut. The dispatched technician pumped it clear, pulled a hairpin out of the drain pump, and installed a new pump motor cleanly.`,
+      author: 'Verified Customer — OE Drain Failure',
     },
     {
-      text: `We needed a 200A solar-ready panel and a 60A circuit for our EV charger in ${location}. ${brand} matched us with an experienced crew who replaced our rusted meter base and finished the entire upgrade in one day.`,
-      author: `T. Wright · EV & Solar Homeowner`
+      text: `Whirlpool Cabrio top-loader kept banging against the drywall and stalling on UL/UE codes. Replacing all four worn suspension rods in ${location} stopped the violent shaking immediately.`,
+      author: 'Property Owner — Top-Load Suspension Fix',
     },
     {
-      text: `A pre-sale home inspection flagged our Zinsco panel and four double-tapped breakers in ${location}. The licensed contractor replaced the load center, added Type 2 surge protection, and got our closing back on track.`,
-      author: `R. Kim · Property Seller`
+      text: `Samsung front-load stopped spinning completely while towels stayed dripping wet. Our technician tested the rotor sensor and control harness and had the drum spinning smoothly again on the first visit.`,
+      author: 'Residential Client — Spin Drive Repair',
     },
     {
-      text: `Our older house in ${location} still had a 60-amp glass fuse box that blew whenever we used kitchen appliances. Converting to a modern 40-space 200A breaker panel gave us safe, dependable power in every room.`,
-      author: `E. Sanders · Homeowner`
+      text: `Water kept slowly filling into the stainless basket even when the power button was off. A quick replacement of the cold/hot water inlet valve prevented an overnight floor flood in ${location}.`,
+      author: 'Homeowner — Inlet Valve Replacement',
     },
     {
-      text: `Storm winds damaged our roof service mast and pulled the weatherhead loose in ${location}. An electrician reached via ${brand} replaced the rigid conduit mast, new 200A meter socket, and main disconnect panel promptly.`,
-      author: `S. Miller · Homeowner`
+      text: `Locked Maytag door latch held an entire load of soaked uniforms hostage. The local tech released it safely without scratching the panel and swapped in an OEM latch assembly.`,
+      author: 'Family Household — Lid Lock Replacement',
     },
     {
-      text: `Added a 100-amp subpanel in our detached workshop and ADU conversion in ${location}. Neat EMT conduit runs, properly separated neutral and ground bars, and zero inspection issues.`,
-      author: `C. Hayes · Property Owner`
+      text: `Washer sounded like a freight train during high-speed spin cycles. A licensed appliance pro rebuilt the rear drum bearings and shock struts cleanly at our ${location} home.`,
+      author: 'Homeowner — Drum Bearing & Shocks',
     },
     {
-      text: `Our growing bakery and kitchen in ${location} kept overloading an undersized 3-phase panel. A commercial electrician upgraded our distribution panelboard, balanced the phases, and scheduled utility cutover after hours.`,
-      author: `J. Rivera · Commercial Manager`
+      text: `Our hallway closet stacked laundry center needed tight-clearance drain pump service. Having a technician experienced in stacked units in ${location} saved tearing out drywall.`,
+      author: 'Condo Owner — Stacked Washer Service',
     },
     {
-      text: `We remodeled our kitchen with an induction range and heat pump water heater, pushing our 100A Challenger panel past its limit. Upgrading to a 200A Square D copper-bus panel solved every capacity constraint.`,
-      author: `L. Garcia · Homeowner`
+      text: `Emergency Friday night burst drain hose left our basement laundry wet. Calling ${brand} got a 24/7 technician dispatched quickly to fit braided supply hoses and a new corrugated drain line.`,
+      author: 'Weekend Emergency Call — Hose & Flood Stabilization',
     },
     {
-      text: `Building a large addition with dual HVAC zones and two EV chargers in ${location} required a 400-amp heavy-up. The electrical contractor handled utility engineering coordination and installed twin 200A panels cleanly.`,
-      author: `K. Bennett · Custom Homeowner`
-    },
-    {
-      text: `Water intrusion rusted out the bottom of our exterior main panel in ${location}. The dispatched electrician swapped in a weather-tight NEMA 3R 200A outdoor panel with new bonding and whole-home surge protection.`,
-      author: `A. Brooks · Homeowner`
-    },
-    {
-      text: `Our home still had a legacy Bulldog Pushmatic panel with obsolete breakers getting hard to source. Upgrading to a modern 200A plug-on neutral panel gave us full AFCI/GFCI safety across bedrooms and baths.`,
-      author: `D. Carter · Homeowner`
+      text: `Speed Queen washers at our small apartment complex went down with door-switch faults. Commercial 24/7 technician restored both machines rapidly so tenants had laundry back before Saturday.`,
+      author: 'Property Manager — Commercial Coin-Op',
     }
   ];
 }

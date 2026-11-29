@@ -12,18 +12,18 @@ eleventyComputed:
 ---
 
 {% set serviceIcons = {
-  '200-amp-panel-upgrade': 'ph-plugs-connected',
-  '400-amp-heavy-up-upgrade': 'ph-gauge',
-  'fpe-zinsco-panel-replacement': 'ph-warning-octagon',
-  'fuse-box-to-breaker-upgrade': 'ph-arrows-clockwise',
-  'subpanel-installation-upgrade': 'ph-squares-four',
-  'meter-base-service-mast-repair': 'ph-power',
-  'ev-solar-ready-panel-upgrade': 'ph-charging-station',
-  'main-breaker-bus-bar-upgrade': 'ph-lightning',
-  'obsolete-challenger-pushmatic-upgrade': 'ph-shield-check',
-  'whole-home-surge-grounding-upgrade': 'ph-shield-plus',
-  'double-tapped-breaker-panel-remediation': 'ph-wrench',
-  'commercial-3-phase-panel-upgrade': 'ph-buildings'
+  'leaking-washer-repair': 'ph-drop',
+  'washer-not-draining-repair': 'ph-drop-half-bottom',
+  'washer-not-spinning-repair': 'ph-gear',
+  'front-load-washer-repair': 'ph-washing-machine',
+  'top-load-washer-repair': 'ph-sliders',
+  'washer-door-lid-lock-repair': 'ph-lock-key',
+  'washer-control-board-error-code-repair': 'ph-cpu',
+  'washer-drum-bearing-shock-repair': 'ph-speaker-high',
+  'washer-water-inlet-valve-fill-repair': 'ph-waves',
+  'stackable-washer-dryer-combo-repair': 'ph-stack',
+  '24-7-emergency-washer-service': 'ph-siren',
+  'commercial-laundromat-washer-repair': 'ph-buildings'
 } %}
 
 {# ── Schemas ────────────────────────────────────────────────────────────── #}
@@ -31,8 +31,8 @@ eleventyComputed:
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Electrical Panel Upgrades in {{ state.name }}",
-  "serviceType": "Electrical Panel Upgrades & 200A/400A Heavy-Ups",
+  "name": "Washing Machine Repair in {{ state.name }}",
+  "serviceType": "24/7 Emergency Washing Machine & Washer Repair",
   "provider": { "@id": "{{ site.DOMAIN }}/#organization" },
   "url": "{{ site.DOMAIN }}/{{ state.slug }}/",
   "areaServed": {
@@ -91,29 +91,26 @@ eleventyComputed:
 
 {# ── Banner ─────────────────────────────────────────────────────────────── #}
 <div class="rs-banner">
-  <div class="banner-bg">
-    <img src="/assets/images/global_hero.webp" alt="Electrical Panel Upgrade Background" loading="lazy">
-  </div>
   <div class="container" style="position:relative;z-index:2">
     <div class="banner-row">
       <div class="banner-content-col">
         <div class="banner-content">
           <div class="sub-label">
-            <span class="live-dot"></span> {{ state.name }} Panel Upgrade Specialists
+            <span class="live-dot"></span> {{ state.name }} 24/7 Washer Repair Dispatch
           </div>
           <h1 class="title">{{ h1Title }}</h1>
           <p class="description">
-            Connect with state-licensed local electricians across {{ state.name }} for 100A-to-200A panel upgrades,
-            400A Class 320 heavy-ups, FPE/Zinsco replacements, fuse box conversions, and EV/solar-ready installations — covering {{ state.cities.length }} {{ state.name }} cities and towns.
+            Connect with local appliance repair technicians across {{ state.name }} for 24 hour emergency leaking washer repair,
+            clogged drain pumps, spin drive failures, stuck door latches, and commercial laundry repairs — covering {{ state.cities.length }} {{ state.name }} cities and towns.
           </p>
           <div class="btn-part" style="margin-top:26px;">
             <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
               <i class="ph ph-phone-call" style="font-size:17px"></i>
               {{ site.PHONE }}
             </a>
-            <a class="readon-ghost-light" href="/contact/">
-              <i class="ph ph-clipboard-text" style="font-size:17px"></i>
-              Request Upgrade Quote
+            <a class="readon-ghost-aqua" href="/contact/">
+              <i class="ph ph-wrench" style="font-size:17px"></i>
+              Request Washer Tech
             </a>
           </div>
         </div>
@@ -121,7 +118,7 @@ eleventyComputed:
       <div class="banner-img-box">
         <picture>
           <source media="(max-width: 767px)" srcset="/assets/images/mobile_hero.webp">
-          <img src="/assets/images/200-amp-panel-upgrade.webp" alt="Licensed electrician upgrading 200A panel in {{ state.name }}" width="960" height="720" fetchpriority="high" decoding="async">
+          <img src="/assets/images/global_hero.webp" alt="24/7 washing machine repair diagnostic service in {{ state.name }}" width="1200" height="800" fetchpriority="high" decoding="async">
         </picture>
       </div>
     </div>
@@ -134,19 +131,19 @@ eleventyComputed:
     <div class="counter-grid">
       <div class="counter-list">
         <div class="counter-text">
-          <div class="counter-icon"><i class="ph ph-shield-check"></i></div>
+          <div class="counter-icon"><i class="ph ph-siren"></i></div>
           <div class="counter-number">
-            <div class="count-row"><span class="rs-count">NEC</span><span class="prefix">2026</span></div>
-            <h5 class="title">{{ state.abbr }} Compliant Heavy-Ups</h5>
+            <div class="count-row"><span class="rs-count">24</span><span class="prefix">/7</span></div>
+            <h5 class="title">{{ state.abbr }} Emergency Leaks &amp; Drains</h5>
           </div>
         </div>
       </div>
       <div class="counter-list">
         <div class="counter-text">
-          <div class="counter-icon"><i class="ph ph-plugs-connected"></i></div>
+          <div class="counter-icon"><i class="ph ph-washing-machine"></i></div>
           <div class="counter-number">
-            <div class="count-row"><span class="rs-count">200A</span><span class="prefix">/ 400A</span></div>
-            <h5 class="title">Residential &amp; Commercial Capacity</h5>
+            <div class="count-row"><span class="rs-count">OEM</span><span class="prefix">Parts</span></div>
+            <h5 class="title">Pumps, Latches, Belts &amp; PCBs</h5>
           </div>
         </div>
       </div>
@@ -166,7 +163,7 @@ eleventyComputed:
 {# ── Services Grid ──────────────────────────────────────────────────────── #}
 <div class="rs-services">
   <div class="container">
-    <h2>24 Hour Residential &amp; Commercial Panel Upgrades in {{ state.name }}</h2>
+    <h2>24 Hour Residential &amp; Commercial Washer Repair in {{ state.name }}</h2>
     <div class="services-row">
       {% for svc in services %}
       <div class="services-slider">
@@ -181,7 +178,7 @@ eleventyComputed:
           {% endif %}
           <div class="services-icon-bar">
             <div class="svc-icon">
-              <i class="ph {{ serviceIcons[svc.slug] or 'ph-plugs-connected' }}"></i>
+              <i class="ph {{ serviceIcons[svc.slug] or 'ph-washing-machine' }}"></i>
             </div>
           </div>
           <div class="services-content">
@@ -201,14 +198,14 @@ eleventyComputed:
               {% if loop.index0 % 3 == 0 %}
                 24 hour dispatch across {{ state.name }} cities and towns.
               {% elif loop.index0 % 3 == 1 %}
-                Residential &amp; commercial licensed contractors serving {{ state.name }} properties.
+                Residential &amp; commercial local technicians serving {{ state.name }} properties.
               {% else %}
-                Permitted NEC upgrades &amp; utility cutover coordination throughout {{ state.name }}.
+                Same-day washer leak, drain &amp; spin repairs throughout {{ state.name }}.
               {% endif %}
             </p>
             <div class="services-btn">
               <a href="{{ site.PHONE_HREF }}">
-                <span class="btn-text">Request Quote</span>
+                <span class="btn-text">Request Repair</span>
                 <span class="arrow-icon">
                   <i class="ph ph-arrow-right" style="font-size:12px"></i>
                 </span>
@@ -222,21 +219,22 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Ampacity Sizing Matrix ─────────────────────────────────────────────── #}
-<section class="ampacity-section">
+{# ── Error Code Decoder ─────────────────────────────────────────────────── #}
+<section class="error-decoder-section">
   <div class="container">
     <div class="sec-center">
-      <span class="sub-label"><i class="ph ph-gauge" style="font-size:12px"></i> {{ state.name }} Sizing Standards</span>
-      <h2>Comparing 100A, 200A &amp; 400A Panel Upgrades in {{ state.name }}</h2>
-      <p class="sec-desc">Plan your service capacity around HVAC tonnage, EV charging, electric cooking, and future home additions.</p>
+      <span class="sub-label"><i class="ph ph-cpu" style="font-size:12px"></i> {{ state.name }} Fault Decoder</span>
+      <h2>Washer Error Codes Repaired Across {{ state.name }}</h2>
+      <p class="sec-desc">Diagnose blinking drain, fill, balance, and door-lock fault codes cleanly with local OEM technicians.</p>
     </div>
-    <div class="ampacity-grid">
-      {% for tierItem in ampacityTiers %}
-      <div class="amp-card {% if loop.index0 == 1 %}amp-featured{% endif %}">
-        <span class="amp-tier-badge">{{ tierItem.tier }}</span>
-        <div class="amp-status">{{ tierItem.status }}</div>
-        <p class="amp-loads"><strong>Typical Supported Loads:</strong> {{ tierItem.loads }}</p>
-        <div class="amp-warning">{{ tierItem.warning }}</div>
+    <div class="decoder-grid">
+      {% for codeItem in errorCodeDecoder %}
+      <div class="decoder-card">
+        <span class="err-code-chip">{{ codeItem.code }}</span>
+        <div class="err-brands">{{ codeItem.brands }}</div>
+        <h3>{{ codeItem.meaning }}</h3>
+        <p>{{ codeItem.symptom }}</p>
+        <div class="err-action"><strong>Tech Step:</strong> {{ codeItem.action }}</div>
       </div>
       {% endfor %}
     </div>
@@ -248,16 +246,16 @@ eleventyComputed:
   <div class="container">
     <div class="choose-grid">
       <div class="choose-img">
-        <img src="/assets/images/400-amp-heavy-up.webp" alt="Licensed electricians in {{ state.name }} installing dual 200A panels for 400A heavy-up" loading="lazy" width="800" height="600">
+        <img src="/assets/images/leaking-washer-repair.webp" alt="Leaking washing machine door boot and drain seal repair in {{ state.name }}" loading="lazy" width="800" height="600">
       </div>
       <div>
         <div class="sec-title4">
           <div class="sub-line"></div>
           <span class="sub-text">
             <i class="ph ph-shield-check" style="font-size:13px"></i>
-            Local Electrical Standards
+            Local Appliance Standards
           </span>
-          <h2>Trusted Panel Upgrade Experts in {{ state.name }}</h2>
+          <h2>Trusted Washing Machine Repair Experts in {{ state.name }}</h2>
           {{ whyChooseContent | safe }}
           <h3>{{ regionalRisk.title }}</h3>
           <p>{{ regionalRisk.text }}</p>
@@ -274,7 +272,7 @@ eleventyComputed:
 </div>
 
 {# ── Who We Are ─────────────────────────────────────────────────────────── #}
-<div class="rs-choose" style="background:var(--stone-bg)">
+<div class="rs-choose" style="background:var(--ice-bg)">
   <div class="container">
     <div class="choose-grid">
       <div>
@@ -282,29 +280,29 @@ eleventyComputed:
           <div class="sub-line"></div>
           <span class="sub-text">
             <i class="ph ph-info" style="font-size:13px"></i>
-            Statewide Project Coordination
+            Statewide 24/7 Dispatch
           </span>
-          <h2>{{ state.name }} Panel Upgrade &amp; Heavy-Up Pros</h2>
+          <h2>{{ state.name }} Washer Repair Pros</h2>
 
           {{ whoWeAreContent | safe }}
 
           <p style="margin-top:20px;">
-            We connect property owners across {{ state.name }} with licensed electricians equipped for permitted 200A/400A heavy-ups, meter base swaps, and commercial switchgear.
+            We coordinate 24 hour residential and commercial washing machine repair dispatch across {{ state.name }}.
           </p>
         </div>
         <div class="about-mini">
           <div class="mini-card">
-            <h4><i class="ph ph-house-line" style="font-size:14px"></i> Residential Heavy-Ups</h4>
-            <p>100A-to-200A &amp; 400A upgrades, FPE/Zinsco replacements &amp; EV-ready panels in {{ state.name }}.</p>
+            <h4><i class="ph ph-house-line" style="font-size:14px"></i> Front-Load &amp; Top-Load</h4>
+            <p>Door boot gaskets, drain pumps, shift actuators &amp; suspension kits in {{ state.name }}.</p>
           </div>
           <div class="mini-card">
-            <h4><i class="ph ph-buildings" style="font-size:14px"></i> Commercial Panelboards</h4>
-            <p>208V/480V 3-phase panelboard upgrades and commercial service disconnects in {{ state.name }}.</p>
+            <h4><i class="ph ph-buildings" style="font-size:14px"></i> Commercial Coin-Op</h4>
+            <p>24/7 Speed Queen, Dexter &amp; multi-housing washer extractors in {{ state.name }}.</p>
           </div>
         </div>
       </div>
       <div class="choose-img">
-        <img src="/assets/images/meter-base-service-mast.webp" alt="200A meter base and exterior disconnect upgrade in {{ state.name }}" loading="lazy" width="800" height="600">
+        <img src="/assets/images/washer-not-spinning.webp" alt="Washing machine spin motor and belt drive service in {{ state.name }}" loading="lazy" width="800" height="600">
       </div>
     </div>
   </div>
@@ -324,11 +322,11 @@ eleventyComputed:
   <div class="container">
     <h2 class="faq-inner-title">
       <i class="ph ph-chat-circle-dots" style="font-size:26px;color:var(--primary);margin-right:8px;vertical-align:middle"></i>
-      Frequently Asked Questions About Panel Upgrades in {{ state.name }}
+      Washing Machine Repair FAQs in {{ state.name }}
     </h2>
     <div class="faq-grid">
       <div class="faq-img">
-        <img src="/assets/images/fpe-zinsco-replacement.webp" alt="Thermal inspection of electrical panel in {{ state.name }}" loading="lazy" width="800" height="600">
+        <img src="/assets/images/washer-control-board.webp" alt="Washer control board PCB testing in {{ state.name }}" loading="lazy" width="800" height="600">
       </div>
       <div class="accordion">
         {% for faq in faqs %}
@@ -347,15 +345,15 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Upgrade Scenarios ──────────────────────────────────────────────────── #}
+{# ── Repair Scenarios ───────────────────────────────────────────────────── #}
 <div class="rs-testimonial">
   <div class="container">
     <div class="sec-inner-title">
       <span class="sub-text">
         <i class="ph ph-shield-check" style="font-size:13px"></i>
-        Upgrade Scenarios
+        Common Repair Calls
       </span>
-      <h2>Typical Panel Upgrade Projects in {{ state.name }}</h2>
+      <h2>Typical Washer Repair Scenarios in {{ state.name }}</h2>
     </div>
     <div class="testi-grid">
       {% for t in testimonials %}
@@ -378,7 +376,7 @@ eleventyComputed:
   <div class="container">
     <h2>
       <i class="ph ph-map-trifold" style="font-size:26px;color:var(--primary);margin-right:8px;vertical-align:middle"></i>
-      Find Electrical Panel Upgrades in {{ state.name }} Cities
+      Find 24/7 Washing Machine Repair in {{ state.name }} Cities
     </h2>
     <div class="addon-row">
       {% for city in state.cities %}
@@ -404,11 +402,11 @@ eleventyComputed:
 {# ── CTA ────────────────────────────────────────────────────────────────── #}
 <div class="cta-strip">
   <div class="container">
-    <h2>Ready for a 200A or 400A Panel Upgrade in {{ state.name }}?</h2>
-    <p>Connect with state-licensed local electricians across {{ state.name }} for permitted service upgrades, FPE/Zinsco replacements, and EV-ready load centers.</p>
+    <h2>Need 24 Hour Washer Repair in {{ state.name }}?</h2>
+    <p>Connect with vetted local appliance technicians across {{ state.name }} for leaking washers, drain pump failures, spin fixes, and stuck door locks.</p>
     <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
       <i class="ph ph-phone-call" style="font-size:18px"></i>
-      {{ site.PHONE }} — Call Now
+      {{ site.PHONE }} — Call 24/7 Dispatch
     </a>
   </div>
 </div>

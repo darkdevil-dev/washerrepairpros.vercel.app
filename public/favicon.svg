@@ -1,19 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="panelAccent" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#14b8a6"/>
-      <stop offset="55%" stop-color="#0f766e"/>
-      <stop offset="100%" stop-color="#d97706"/>
-    </linearGradient>
-  </defs>
-  <rect width="256" height="256" rx="44" fill="#0b1412"/>
-  <rect x="34" y="28" width="188" height="200" rx="22" fill="#13221f" stroke="url(#panelAccent)" stroke-width="10"/>
-  <rect x="64" y="56" width="128" height="36" rx="8" fill="#0f766e"/>
-  <path d="M138,44 L104,90 L126,90 L118,122 L152,76 L130,76 Z" fill="#f59e0b"/>
-  <rect x="64" y="128" width="54" height="18" rx="4" fill="#14b8a6"/>
-  <rect x="138" y="128" width="54" height="18" rx="4" fill="#14b8a6"/>
-  <rect x="64" y="160" width="54" height="18" rx="4" fill="#0d9488"/>
-  <rect x="138" y="160" width="54" height="18" rx="4" fill="#0d9488"/>
-  <rect x="64" y="192" width="54" height="18" rx="4" fill="#d97706"/>
-  <rect x="138" y="192" width="54" height="18" rx="4" fill="#d97706"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0b132b"/>
+  <rect x="4" y="4" width="56" height="56" rx="13" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="14" y="12" width="36" height="40" rx="5" fill="#172554" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="14" y1="21" x2="50" y2="21" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="21" cy="16.5" r="1.8" fill="#e11d48"/>
+  <circle cx="27" cy="16.5" r="1.8" fill="#22d3ee"/>
+  <rect x="34" y="14.8" width="11" height="3.4" rx="1.7" fill="#93c5fd"/>
+  <circle cx="32" cy="36" r="10.5" fill="#0b132b" stroke="#22d3ee" stroke-width="2.4"/>
+  <path d="M24.5 36.5c2.2-2.2 4.8-2.2 7.5 0s5.3 2.2 7.5 0" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
 </svg>

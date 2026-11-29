@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{{ (title | safe) if title else (site.BRAND + " | USA 200A & 400A Electrical Panel Upgrades") }}</title>
-  <meta name="description" content="{{ (description | safe) if description else 'Nationwide USA electrical panel upgrade referral network. Connect with state-licensed local electricians for 100A to 200A upgrades, 400A heavy-ups, FPE/Zinsco replacements, and EV/solar-ready panels.' }}">
+  <title>{{ (title | safe) if title else (site.BRAND + " | 24 Hour US Emergency Washing Machine Repair") }}</title>
+  <meta name="description" content="{{ (description | safe) if description else 'Nationwide 24/7 washing machine repair referral network. Connect with licensed local appliance technicians near you for leaking washers, drain pumps, spin failures, door locks & commercial repair.' }}">
 
   {# Canonical, Robots & USA Targeting #}
   {% if noindex %}
@@ -31,19 +31,19 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="{{ site.BRAND }}">
-  <meta property="og:title" content="{{ (title | safe) if title else (site.BRAND + ' | USA 200A & 400A Electrical Panel Upgrades') }}">
-  <meta property="og:description" content="{{ (description | safe) if description else 'Nationwide USA electrical panel upgrade referral network. Connect with state-licensed local electricians for 100A to 200A upgrades, 400A heavy-ups, FPE/Zinsco replacements, and EV/solar-ready panels.' }}">
+  <meta property="og:title" content="{{ (title | safe) if title else (site.BRAND + ' | 24 Hour US Emergency Washing Machine Repair') }}">
+  <meta property="og:description" content="{{ (description | safe) if description else 'Nationwide 24/7 washing machine repair referral network. Connect with licensed local appliance technicians near you for leaking washers, drain pumps, spin failures & door locks.' }}">
   <meta property="og:url" content="{{ site.DOMAIN }}{{ page.url }}">
-  <meta property="og:image" content="{{ site.DOMAIN }}/assets/images/200-amp-panel-upgrade.webp">
-  <meta property="og:image:width" content="960">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="200A Copper-Bus Electrical Panel Upgrade Installation - {{ site.BRAND }}">
+  <meta property="og:image" content="{{ site.DOMAIN }}/assets/images/global_hero.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="24/7 US Washing Machine Repair Service Diagnostic Console - {{ site.BRAND }}">
 
   {# Twitter Card #}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ (title | safe) if title else (site.BRAND + ' | USA 200A & 400A Electrical Panel Upgrades') }}">
-  <meta name="twitter:description" content="{{ (description | safe) if description else 'Nationwide USA electrical panel upgrade referral network. Connect with state-licensed local electricians for 100A to 200A upgrades, 400A heavy-ups, FPE/Zinsco replacements, and EV/solar-ready panels.' }}">
-  <meta name="twitter:image" content="{{ site.DOMAIN }}/assets/images/200-amp-panel-upgrade.webp">
+  <meta name="twitter:title" content="{{ (title | safe) if title else (site.BRAND + ' | 24 Hour US Emergency Washing Machine Repair') }}">
+  <meta name="twitter:description" content="{{ (description | safe) if description else 'Nationwide 24/7 washing machine repair referral network. Connect with licensed local appliance technicians near you for leaking washers, drain pumps, spin failures & door locks.' }}">
+  <meta name="twitter:image" content="{{ site.DOMAIN }}/assets/images/global_hero.webp">
 
   {# ── Critical Resource Hints ── #}
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,8 +51,8 @@
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
   <link rel="dns-prefetch" href="https://www.clarity.ms">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap"></noscript>
 
   {# Phosphor Icons CSS (Self Hosted) #}
   <link rel="stylesheet" type="text/css" href="/assets/phosphor/regular/style.css">
@@ -72,7 +72,7 @@
         "url": "{{ site.DOMAIN }}/",
         "name": "{{ site.BRAND }}",
         "inLanguage": "en-US",
-        "description": "US Electrical Panel Upgrade, 200A/400A Heavy-Up & Obsolete Load Center Replacement Referral Network"
+        "description": "24/7 US Washing Machine Repair, Leaking Washer & Drain Failure Referral Network"
       },
       {
         "@type": "Organization",
@@ -97,7 +97,7 @@
       {
         "@type": "SiteNavigationElement",
         "@id": "{{ site.DOMAIN }}/#navigation",
-        "name": ["Home", "Upgrade Services", "About Us", "Request Quote", "Privacy Policy", "Terms of Service"],
+        "name": ["Home", "Washer Services", "About Us", "Request Repair", "Privacy Policy", "Terms of Service"],
         "url": [
           "{{ site.DOMAIN }}/",
           "{{ site.DOMAIN }}/services/",
@@ -149,17 +149,18 @@
 
 {% set servicesLink = '/services/' %}
 
-{# ── Top Utility Announcement Bar ─────────────────────────────────────── #}
-<div class="top-utility-bar">
+{# ── Top Emergency Ticker ─────────────────────────────────────────────── #}
+<div class="emerg-ticker">
   <div class="container">
-    <div class="utility-inner">
-      <div class="utility-left">
-        <span class="utility-item"><i class="ph ph-shield-check"></i> NEC-Compliant 200A &amp; 400A Upgrades</span>
-        <span class="utility-item"><i class="ph ph-warning-octagon"></i> FPE, Zinsco &amp; Fuse Box Replacement</span>
-        <span class="utility-item"><i class="ph ph-map-pin"></i> All US Regions Covered</span>
+    <div class="ticker-inner">
+      <div class="ticker-left">
+        <span class="ticker-tag"><span class="pulse-coral"></span> 24 Hour Flood &amp; Drain Emergency Dispatch</span>
+        <span class="ticker-tag"><i class="ph ph-washing-machine"></i> LG · Samsung · Whirlpool · Maytag · GE · Speed Queen</span>
       </div>
-      <div class="utility-right">
-        <a href="{{ site.PHONE_HREF }}"><i class="ph ph-phone-call"></i> Project Dispatch: {{ site.PHONE }}</a>
+      <div>
+        <a href="{{ site.PHONE_HREF }}" class="ticker-call">
+          <i class="ph ph-phone-call"></i> 24/7 Emergency Line: {{ site.PHONE }}
+        </a>
       </div>
     </div>
   </div>
@@ -171,19 +172,19 @@
     <div class="header-inner">
       <a href="/" class="logo">
         <div class="logo-icon">
-          <i class="ph ph-plugs-connected" style="font-size:23px;color:#fbbf24"></i>
+          <i class="ph ph-washing-machine" style="font-size:24px;color:#ffffff"></i>
         </div>
         <div class="logo-text">
           <div class="brand">{{ site.BRAND }}</div>
-          <div class="tagline">USA Electrical Panel &amp; Service Upgrades</div>
+          <div class="tagline">24/7 US Washing Machine Repair</div>
         </div>
       </a>
       <nav aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="/">Home</a></li>
-          <li><a href="{{ servicesLink }}">Upgrade Services</a></li>
+          <li><a href="{{ servicesLink }}">Washer Services</a></li>
           <li><a href="/about/">About Us</a></li>
-          <li><a href="/contact/">Request Quote</a></li>
+          <li><a href="/contact/">Request Repair</a></li>
           <li>
             <a href="{{ site.PHONE_HREF }}" class="header-phone">
               <i class="ph ph-phone-call" style="font-size:15px"></i>
@@ -200,9 +201,9 @@
   <div class="mobile-menu" id="mobileMenu">
     <ul class="mobile-nav-links">
       <li><a href="/">Home</a></li>
-      <li><a href="{{ servicesLink }}">Upgrade Services</a></li>
+      <li><a href="{{ servicesLink }}">Washer Services</a></li>
       <li><a href="/about/">About Us</a></li>
-      <li><a href="/contact/">Request Quote</a></li>
+      <li><a href="/contact/">Request Repair</a></li>
       <li>
         <a href="{{ site.PHONE_HREF }}" class="mobile-header-phone">
           <i class="ph ph-phone-call" style="font-size:18px"></i>
@@ -222,21 +223,21 @@
 
       <div class="footer-brand">
         <div class="brand-name">
-          <i class="ph ph-plugs-connected" style="font-size:21px;color:#fbbf24"></i>
+          <i class="ph ph-washing-machine" style="font-size:21px;color:#22d3ee"></i>
           {{ site.BRAND }}
         </div>
-        <p>US-wide referral network connecting homeowners and commercial property managers with state-licensed electricians for 100A-to-200A panel upgrades, 400A heavy-ups, FPE/Zinsco replacements, fuse conversions, and EV/solar-ready service panels.</p>
+        <p>US-wide 24/7 emergency referral network connecting homeowners, condo managers, and laundromats with licensed appliance repair technicians for leaking washers, drain pump failures, spin issues, and commercial extractors.</p>
       </div>
 
       <div class="footer-col">
-        <h4>Panel Upgrade Services</h4>
+        <h4>Washer Repair Services</h4>
         <ul>
-          <li><a href="/services/200-amp-panel-upgrade/"><i class="ph ph-plugs-connected"></i>100A to 200A Upgrades</a></li>
-          <li><a href="/services/400-amp-heavy-up-upgrade/"><i class="ph ph-gauge"></i>400A Heavy-Up Service</a></li>
-          <li><a href="/services/fpe-zinsco-panel-replacement/"><i class="ph ph-warning-octagon"></i>FPE &amp; Zinsco Replacement</a></li>
-          <li><a href="/services/fuse-box-to-breaker-upgrade/"><i class="ph ph-arrows-clockwise"></i>Fuse Box Conversions</a></li>
-          <li><a href="/services/ev-solar-ready-panel-upgrade/"><i class="ph ph-charging-station"></i>EV &amp; Solar-Ready Panels</a></li>
-          <li><a href="{{ servicesLink }}"><i class="ph ph-arrow-right"></i>View All Upgrade Services</a></li>
+          <li><a href="/services/leaking-washer-repair/"><i class="ph ph-drop"></i>Leaking Washer Repair</a></li>
+          <li><a href="/services/washer-not-draining-repair/"><i class="ph ph-drop-half-bottom"></i>Washer Not Draining</a></li>
+          <li><a href="/services/washer-not-spinning-repair/"><i class="ph ph-gear"></i>Not Spinning / Agitating</a></li>
+          <li><a href="/services/front-load-washer-repair/"><i class="ph ph-washing-machine"></i>Front-Load &amp; Boot Seals</a></li>
+          <li><a href="/services/24-7-emergency-washer-service/"><i class="ph ph-siren"></i>24/7 Emergency Dispatch</a></li>
+          <li><a href="{{ servicesLink }}"><i class="ph ph-arrow-right"></i>View All Services</a></li>
         </ul>
       </div>
 
@@ -245,9 +246,9 @@
         <ul>
           <li><a href="/"><i class="ph ph-house"></i>Home</a></li>
           <li><a href="/about/"><i class="ph ph-info"></i>About Us</a></li>
-          <li><a href="/contact/"><i class="ph ph-chat-circle"></i>Request Upgrade Quote</a></li>
-          <li><a href="{{ servicesLink }}"><i class="ph ph-briefcase"></i>All Upgrade Services</a></li>
-          <li><a href="{{ site.PHONE_HREF }}"><i class="ph ph-phone"></i>Call Dispatch</a></li>
+          <li><a href="/contact/"><i class="ph ph-chat-circle"></i>Request Washer Service</a></li>
+          <li><a href="{{ servicesLink }}"><i class="ph ph-wrench"></i>All Washer Services</a></li>
+          <li><a href="{{ site.PHONE_HREF }}"><i class="ph ph-phone"></i>Call 24/7 Dispatch</a></li>
           <li><a href="/privacy-policy/"><i class="ph ph-file-text"></i>Privacy Policy</a></li>
           <li><a href="/terms/"><i class="ph ph-file-text"></i>Terms of Service</a></li>
         </ul>
@@ -266,12 +267,12 @@
       </div>
 
       <div class="footer-col">
-        <h4>US Upgrade Dispatch</h4>
+        <h4>24/7 Washer Dispatch</h4>
         <div class="footer-contact-item">
           <span class="ci-icon"><i class="ph ph-phone-call"></i></span>
           <p>
             <a href="{{ site.PHONE_HREF }}">{{ site.PHONE }}</a><br>
-            <small style="color:rgba(255,255,255,0.55);font-size:11px">24/7 USA Referral &amp; Scheduling</small>
+            <small style="color:rgba(255,255,255,0.55);font-size:11px">24 Hour Emergency Leak &amp; Drain Dispatch</small>
           </p>
         </div>
         <div class="footer-contact-item">
@@ -280,15 +281,15 @@
         </div>
         <div class="footer-contact-item">
           <span class="ci-icon"><i class="ph ph-clock"></i></span>
-          <p>Residential &amp; Commercial Heavy-Ups<br>Permit &amp; Utility Coordination</p>
+          <p>Open 24 Hours / 7 Days / 365 Days<br>Residential &amp; Commercial Washers</p>
         </div>
       </div>
 
     </div>
 
-    <div class="footer-disclaimer-box" style="margin: 28px 0 20px; padding: 16px 20px; background: rgba(255,255,255,0.03); border-radius: 10px; border: 1px solid rgba(255,255,255,0.08); text-align: center;">
-      <p style="font-size: 11.5px; color: rgba(255,255,255,0.6); line-height: 1.65; margin: 0;">
-        <strong>Service &amp; Referral Disclosure:</strong> {{ site.BRAND }} is an independent US lead-connection and referral platform that connects property owners with locally licensed, independent electrical contractors for electrical panel upgrades, service heavy-ups, and subpanel installations. {{ site.BRAND }} does not directly perform electrical work or set contractor pricing, and does not guarantee work performed by third-party contractors. Always verify state licensing, permitting, and insurance credentials before authorizing project work.
+    <div class="footer-disclaimer-box" style="margin: 28px 0 20px; padding: 16px 20px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); text-align: center;">
+      <p style="font-size: 11.5px; color: rgba(255,255,255,0.62); line-height: 1.65; margin: 0;">
+        <strong>Service &amp; Referral Disclosure:</strong> {{ site.BRAND }} is an independent US lead-connection and referral platform that connects homeowners and businesses with independent local appliance repair contractors for washing machine diagnostics and repair. {{ site.BRAND }} does not directly perform appliance repairs or set contractor pricing, and does not warrant work performed by third-party service providers. Always confirm licensing, insurance, and written estimates directly with your local technician before work begins.
       </p>
     </div>
 
@@ -303,7 +304,7 @@
 </footer>
 
 {# ── Floating Phone CTA ───────────────────────────────────────────────── #}
-<a href="{{ site.PHONE_HREF }}" class="float-phone" aria-label="Call US electrical panel upgrade dispatch">
+<a href="{{ site.PHONE_HREF }}" class="float-phone" aria-label="Call 24/7 washing machine repair dispatch">
   <i class="ph ph-phone-call" style="font-size:24px;color:#fff"></i>
 </a>
 

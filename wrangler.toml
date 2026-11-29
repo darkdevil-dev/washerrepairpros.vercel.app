@@ -1,6 +1,5 @@
-name = "panelupgradepros"
+name = "washerrepairpros"
 compatibility_date = "2024-07-08"
 
 [assets]
 directory = "_site"
-

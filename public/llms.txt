@@ -1,31 +1,31 @@
-# Panel Upgrade Pros
+# Washer Repair Pros
 
-> Connect with state-licensed US electrical contractors for 24 hour electrical panel upgrade service near you: 100A to 200A panel upgrades, 400A heavy-ups, FPE & Zinsco replacements, fuse box conversions, and commercial 3-phase panelboard upgrades.
+> Connect 24/7 with state-licensed & insured appliance repair technicians near you for emergency leaking washing machine repair, washer not draining fixes, spin/motor failures, door boot seals, and residential or commercial washer service across the United States.
 
-Panel Upgrade Pros is a nationwide US referral platform helping residential and commercial property owners reach 24/7 local electricians specializing in high-capacity electrical panel upgrades and obsolete load-center replacements across the United States.
+Washer Repair Pros is a nationwide US referral platform connecting homeowners, property managers, and commercial laundromats with verified local washing machine technicians available 24 hours a day.
 
-Core residential and commercial upgrade capabilities include 24/7 emergency electrical panel replacement near you, 100-amp to 200-amp main panel upgrades, 400-amp Class 320 heavy-up installations, insurance-mandated Federal Pacific (FPE) Stab-Lok and Zinsco/Challenger replacements, vintage 60A screw-in fuse box conversions, detached garage and ADU subpanels, meter base and weatherhead service mast replacements, EV and solar-ready load centers, Type 1/Type 2 panel surge protection, and commercial 24/7 3-phase switchgear upgrades.
+Core emergency & repair services include leaking washer floor-flood repairs, washer not draining & drain pump replacements, washer not spinning or agitating repairs, front-load door boot bellows replacements, top-load suspension & actuator repairs, stuck door/lid lock replacements, error code & main PCB board diagnostics (`UE`, `OE`, `5C`, `4C`, `F21`), drum bearing & shock absorber repairs, water inlet valve replacements, stackable laundry center service, 24/7 emergency dispatch, and commercial coin-op / multi-housing washer repair.
 
 ## Core Services
 
-- [24 Hour USA Electrical Panel Upgrades](https://panelupgradepros.vercel.app/): 100A to 200A heavy-ups, 400A service upgrades, and obsolete panel replacements.
-- [All Panel Upgrade Services](https://panelupgradepros.vercel.app/services/): Complete directory of residential & commercial panel upgrade capabilities near you.
-- [100A to 200A Electrical Panel Upgrade](https://panelupgradepros.vercel.app/services/200-amp-panel-upgrade/): Most common residential service heavy-up for modern appliances, HVAC, and EVs.
-- [400A Heavy-Up Service Upgrade](https://panelupgradepros.vercel.app/services/400-amp-heavy-up-upgrade/): High-capacity dual-200A or 400A Class 320 service for large homes and workshops.
-- [Federal Pacific (FPE) & Zinsco Replacement](https://panelupgradepros.vercel.app/services/fpe-zinsco-panel-replacement/): Safe replacement of insurance-flagged fire-hazard electrical panels.
-- [Fuse Box to Breaker Panel Conversion](https://panelupgradepros.vercel.app/services/fuse-box-to-breaker-upgrade/): Replacing 60A screw-in fuse boxes with modern 200A breaker load centers.
-- [Garage, Workshop & ADU Subpanels](https://panelupgradepros.vercel.app/services/subpanel-installation-upgrade/): 60A–125A subpanel expansion with isolated neutral and ground bars.
-- [Meter Base & Service Mast Replacement](https://panelupgradepros.vercel.app/services/meter-base-service-mast-repair/): Storm-damaged weatherheads, meter sockets, and utility riser upgrades.
-- [EV Charger & Solar-Ready Panel Upgrade](https://panelupgradepros.vercel.app/services/ev-solar-ready-panel-upgrade/): NEC load calculations and solar-ready bus bars for EVs, heat pumps, and solar.
-- [Main Breaker & Copper Bus Bar Upgrade](https://panelupgradepros.vercel.app/services/main-breaker-bus-bar-upgrade/): Upgrading corroded or undersized main disconnects and copper-bus load centers.
-- [Challenger & Pushmatic Panel Replacement](https://panelupgradepros.vercel.app/services/obsolete-challenger-pushmatic-upgrade/): Replacing discontinued legacy panels with UL-listed modern gear.
-- [Whole-Home Surge & Grounding Rod Upgrade](https://panelupgradepros.vercel.app/services/whole-home-surge-grounding-upgrade/): Type 1/2 SPD installation, water pipe bonding, and dual ground rods.
-- [Double-Tapped & Full Panel Remediation](https://panelupgradepros.vercel.app/services/double-tapped-breaker-panel-remediation/): Correcting home inspection double-taps and maxed-out breaker slots.
-- [Commercial 3-Phase Panel & Switchgear](https://panelupgradepros.vercel.app/services/commercial-3-phase-panel-upgrade/): Heavy-duty 208V/480V commercial 24/7 panelboard upgrades and load balancing.
+- [24 Hour USA Washer Repair Service Near Me](https://washerrepairpros.vercel.app/): Same-day & 24/7 emergency residential and commercial washing machine repair.
+- [All Washer Repair Services](https://washerrepairpros.vercel.app/services/): Complete catalog of emergency washer diagnostics & part replacements.
+- [Leaking Washing Machine Repair](https://washerrepairpros.vercel.app/services/leaking-washer-repair/): Door boot gaskets, drain hoses, pump seals & flood prevention.
+- [Washer Not Draining & Drain Pump Repair](https://washerrepairpros.vercel.app/services/washer-not-draining-repair/): Standing water removal, coin-trap clogs & failing drain pumps.
+- [Washer Not Spinning or Agitating Repair](https://washerrepairpros.vercel.app/services/washer-not-spinning-repair/): Drive belts, shift actuators, motor couplers & clutch assemblies.
+- [Front-Load Washer & Boot Seal Repair](https://washerrepairpros.vercel.app/services/front-load-washer-repair/): Moldy or torn rubber bellows seals, spider shafts & front-load diagnostics.
+- [Top-Load Washer & Suspension Repair](https://washerrepairpros.vercel.app/services/top-load-washer-repair/): Worn suspension damper rods, agitator dogs & lid switches.
+- [Washer Door Latch & Lid Lock Replacement](https://washerrepairpros.vercel.app/services/washer-door-lid-lock-repair/): Locked doors trapping wet laundry, broken strikers & electronic locks.
+- [Washer Control Board & Error Code Repair](https://washerrepairpros.vercel.app/services/washer-control-board-error-code-repair/): Main PCB relay boards, interfaces & OE/UE/5C/F21 error diagnostics.
+- [Loud Washer Bearing & Shock Absorber Repair](https://washerrepairpros.vercel.app/services/washer-drum-bearing-shock-repair/): Spin-cycle roaring bearings, damper struts & heavy floor shaking.
+- [Water Inlet Valve & Fill Sensor Repair](https://washerrepairpros.vercel.app/services/washer-water-inlet-valve-fill-repair/): Slow filling, continuous overfill & water pressure switch fixes.
+- [Stackable Laundry Center & Combo Repair](https://washerrepairpros.vercel.app/services/stackable-washer-dryer-combo-repair/): Closet laundry towers, tight-space stacked units & ventless combos.
+- [24/7 Emergency Washing Machine Service](https://washerrepairpros.vercel.app/services/24-7-emergency-washer-service/): Urgent dispatch for burst hoses, flooding drums & electrical smells.
+- [Commercial & Coin-Op Washer Repair](https://washerrepairpros.vercel.app/services/commercial-laundromat-washer-repair/): Commercial 24/7 Speed Queen, Dexter & Maytag vended extractors.
 
 ## Contact Information
 
-- Website: https://panelupgradepros.vercel.app/
+- Website: https://washerrepairpros.vercel.app/
 - Contact Phone: (866) 945-9177
-- Email: support@panelupgradepros.com
-- Dispatch Availability: 24 Hour / 24/7 US Referral Coverage
+- Email: support@washerrepairpros.com
+- Dispatch Availability: 24 Hour / 24/7 Emergency US Appliance Dispatch

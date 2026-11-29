@@ -1,7 +1,7 @@
 ---
 layout: layout.njk
-title: "24 Hour Electrical Panel Upgrade Services Near Me | Panel Upgrade Pros"
-description: "Explore all 12 residential & commercial electrical panel upgrade services near you: 100A to 200A heavy-ups, 400A panels, FPE/Zinsco replacements, fuse conversions, and 24/7 commercial panelboards."
+title: "24 Hour Washing Machine Repair Services Near Me | Washer Repair Pros"
+description: "Explore all 12 residential & commercial washing machine repair services near you: leaking washer fixes, OE/5C drain pump repairs, spin motors, door locks & 24/7 emergency dispatch."
 permalink: "services/index.html"
 ---
 
@@ -10,11 +10,11 @@ permalink: "services/index.html"
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "{{ site.BRAND }} - Panel Upgrade Services",
+  "name": "{{ site.BRAND }} - Washing Machine Repair Services",
   "url": "{{ site.DOMAIN }}/services/",
   "about": {
     "@type": "Service",
-    "serviceType": "Electrical Panel Upgrades & 200A/400A Service Heavy-Ups",
+    "serviceType": "24/7 Emergency Washing Machine Repair",
     "provider": { "@id": "{{ site.DOMAIN }}/#organization" },
     "areaServed": { "@type": "Country", "name": "United States" }
   }
@@ -26,24 +26,24 @@ permalink: "services/index.html"
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.DOMAIN }}/" },
-    { "@type": "ListItem", "position": 2, "name": "Upgrade Services", "item": "{{ site.DOMAIN }}/services/" }
+    { "@type": "ListItem", "position": 2, "name": "Washer Services", "item": "{{ site.DOMAIN }}/services/" }
   ]
 }
 </script>
 
 {% set serviceIcons = {
-  '200-amp-panel-upgrade': 'ph-plugs-connected',
-  '400-amp-heavy-up-upgrade': 'ph-gauge',
-  'fpe-zinsco-panel-replacement': 'ph-warning-octagon',
-  'fuse-box-to-breaker-upgrade': 'ph-arrows-clockwise',
-  'subpanel-installation-upgrade': 'ph-squares-four',
-  'meter-base-service-mast-repair': 'ph-power',
-  'ev-solar-ready-panel-upgrade': 'ph-charging-station',
-  'main-breaker-bus-bar-upgrade': 'ph-lightning',
-  'obsolete-challenger-pushmatic-upgrade': 'ph-shield-check',
-  'whole-home-surge-grounding-upgrade': 'ph-shield-plus',
-  'double-tapped-breaker-panel-remediation': 'ph-wrench',
-  'commercial-3-phase-panel-upgrade': 'ph-buildings'
+  'leaking-washer-repair': 'ph-drop',
+  'washer-not-draining-repair': 'ph-drop-half-bottom',
+  'washer-not-spinning-repair': 'ph-gear',
+  'front-load-washer-repair': 'ph-washing-machine',
+  'top-load-washer-repair': 'ph-sliders',
+  'washer-door-lid-lock-repair': 'ph-lock-key',
+  'washer-control-board-error-code-repair': 'ph-cpu',
+  'washer-drum-bearing-shock-repair': 'ph-speaker-high',
+  'washer-water-inlet-valve-fill-repair': 'ph-waves',
+  'stackable-washer-dryer-combo-repair': 'ph-stack',
+  '24-7-emergency-washer-service': 'ph-siren',
+  'commercial-laundromat-washer-repair': 'ph-buildings'
 } %}
 
 {# ── Breadcrumb ─────────────────────────────────────────────────────────── #}
@@ -53,43 +53,40 @@ permalink: "services/index.html"
       <i class="ph ph-house" style="font-size:13px"></i>
       <a href="/">Home</a>
       <span class="bc-sep">›</span>
-      <span>Upgrade Services</span>
+      <span>Washer Services</span>
     </div>
   </div>
 </div>
 
 {# ── Banner ─────────────────────────────────────────────────────────────── #}
 <div class="rs-banner">
-  <div class="banner-bg">
-    <img src="/assets/images/global_hero.webp" alt="Electrical Panel Upgrade Background" loading="lazy">
-  </div>
   <div class="container" style="position:relative;z-index:2">
     <div class="banner-row">
       <div class="banner-content-col">
         <div class="banner-content">
           <div class="sub-label">
-            <span class="live-dot"></span> Specialized Panel Upgrade Catalog
+            <span class="live-dot"></span> Full Appliance Repair Catalog
           </div>
           <h1 class="title">
-            Electrical Panel Upgrade Services <span id="svcLocationSpan">Nationwide</span>
+            24 Hour Washing Machine Repair Services <span id="svcLocationSpan">Nationwide</span>
           </h1>
           <p class="description" id="svcBannerDesc">
-            Connect with state-licensed local electricians for 100A-to-200A upgrades, 400A heavy-ups, FPE and Zinsco replacements, fuse conversions, meter masts, and EV/solar-ready panels.
+            Connect 24/7 with vetted local US appliance repair technicians for leaking washers, drain pump obstructions, spin motor &amp; suspension fixes, door latches, and commercial machines.
           </p>
           <div class="btn-part" style="margin-top:26px;">
             <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
               <i class="ph ph-phone-call" style="font-size:17px"></i>
               {{ site.PHONE }}
             </a>
-            <a class="readon-ghost-light" href="/contact/">
-              <i class="ph ph-clipboard-text" style="font-size:17px"></i>
-              Request Upgrade Quote
+            <a class="readon-ghost-aqua" href="/contact/">
+              <i class="ph ph-wrench" style="font-size:17px"></i>
+              Request Service
             </a>
           </div>
         </div>
       </div>
       <div class="banner-img-box">
-        <img src="/assets/images/200-amp-panel-upgrade.webp" alt="200A Electrical Panel Upgrade Service" width="960" height="720" fetchpriority="high" decoding="async">
+        <img src="/assets/images/global_hero.webp" alt="24/7 Washing Machine Repair Diagnostic Console" width="1200" height="800" fetchpriority="high" decoding="async">
       </div>
     </div>
   </div>
@@ -98,7 +95,7 @@ permalink: "services/index.html"
 {# ── Services Grid ──────────────────────────────────────────────────────── #}
 <div class="rs-services">
   <div class="container">
-    <h2>Permitted Electrical Panel &amp; Service Upgrades <span class="js-loc-h2"></span></h2>
+    <h2>Residential &amp; Commercial Washer Repair <span class="js-loc-h2"></span></h2>
     <div class="services-row">
       {% for svc in services %}
       <div class="services-slider">
@@ -113,7 +110,7 @@ permalink: "services/index.html"
           {% endif %}
           <div class="services-icon-bar">
             <div class="svc-icon">
-              <i class="ph {{ serviceIcons[svc.slug] or 'ph-plugs-connected' }}"></i>
+              <i class="ph {{ serviceIcons[svc.slug] or 'ph-washing-machine' }}"></i>
             </div>
           </div>
           <div class="services-content">
@@ -127,7 +124,7 @@ permalink: "services/index.html"
             </p>
             <div class="services-btn">
               <a href="/services/{{ svc.slug }}/">
-                <span class="btn-text">View Upgrade Details</span>
+                <span class="btn-text">View Repair Scope</span>
                 <span class="arrow-icon">
                   <i class="ph ph-arrow-right" style="font-size:12px"></i>
                 </span>
@@ -144,8 +141,8 @@ permalink: "services/index.html"
 {# ── CTA Strip ──────────────────────────────────────────────────────────── #}
 <div class="cta-strip">
   <div class="container">
-    <h2 id="svcCtaH2">Planning an Electrical Panel Upgrade?</h2>
-    <p>Connect with licensed independent electrical contractors equipped for load calculations, permitting, utility shutoffs, and inspection sign-off.</p>
+    <h2 id="svcCtaH2">Washer Leaking or Not Draining? Call 24/7</h2>
+    <p>Reach licensed local appliance repair technicians equipped for same-day drain, leak, and spin cycle repairs across all major brands.</p>
     <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
       <i class="ph ph-phone-call" style="font-size:18px"></i>
       {{ site.PHONE }} — Call Dispatch
@@ -176,23 +173,23 @@ permalink: "services/index.html"
   var desc = document.getElementById('svcBannerDesc');
   if (desc) {
     desc.textContent = loc.cityName
-      ? 'Permitted electrical panel upgrade services in ' + loc.cityName + ', ' + loc.stateName + '. Connect with licensed local electricians for 200A/400A heavy-ups, FPE/Zinsco replacements & EV-ready panels.'
-      : 'Permitted electrical panel upgrade services across ' + loc.stateName + '. Connect with licensed local electricians for 200A/400A heavy-ups, FPE/Zinsco replacements & EV-ready panels.';
+      ? '24 hour emergency washing machine repair in ' + loc.cityName + ', ' + loc.stateName + '. Connect with local technicians for leaking seals, clogged drain pumps, spin faults & stuck locks.'
+      : '24 hour emergency washing machine repair across ' + loc.stateName + '. Connect with local technicians for leaking seals, clogged drain pumps, spin faults & stuck locks.';
   }
 
   document.querySelectorAll('.js-loc-h2').forEach(function (el) { el.textContent = locText; });
 
   var ctaH2 = document.getElementById('svcCtaH2');
-  if (ctaH2) ctaH2.textContent = 'Planning an Electrical Panel Upgrade ' + locText + '?';
+  if (ctaH2) ctaH2.textContent = 'Need Washer Repair ' + locText + '?';
 
-  document.title = 'Electrical Panel Upgrade Services ' + locText + ' | {{ site.BRAND }}';
+  document.title = '24 Hour Washer Repair Services ' + locText + ' | {{ site.BRAND }}';
 
   var bc = document.getElementById('svcBreadcrumb');
   if (bc) {
     var extra = '';
     if (loc.stateSlug) extra += '<span class="bc-sep">›</span><a href="/' + loc.stateSlug + '/">' + loc.stateName + '</a>';
     if (loc.citySlug) extra += '<span class="bc-sep">›</span><a href="/' + loc.stateSlug + '/' + loc.citySlug + '/">' + loc.cityName + '</a>';
-    bc.innerHTML = '<i class="ph ph-house" style="font-size:13px"></i><a href="/">Home</a>' + extra + '<span class="bc-sep">›</span><span>Upgrade Services</span>';
+    bc.innerHTML = '<i class="ph ph-house" style="font-size:13px"></i><a href="/">Home</a>' + extra + '<span class="bc-sep">›</span><span>Washer Services</span>';
   }
 })();
 </script>
