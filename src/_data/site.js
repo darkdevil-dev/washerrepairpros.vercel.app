@@ -1,7 +1,7 @@
 export default {
   BRAND: 'Washer Repair Pros',
-  PHONE: '(866) 945-9177',
-  PHONE_HREF: 'tel:+18669459177',
+  PHONE: '(877) 505-0271',
+  PHONE_HREF: 'tel:+18775050271',
   EMAIL: 'support@washerrepairpros.com',
   DOMAIN: 'https://washerrepairpros.vercel.app',
   YEAR: new Date().getFullYear(),
